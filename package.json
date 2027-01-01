@@ -10,7 +10,7 @@
     "test": "node tests/test_obj_viewer.mjs && node tests/test_frontend_studio.mjs"
   },
   "dependencies": {
-    "three": "0.187.0"
+    "three": "0.188.0"
   },
   "devDependencies": {
     "esbuild": "0.28.2"
